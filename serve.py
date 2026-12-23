@@ -41,6 +41,9 @@ class Site(BaseHTTPRequestHandler):
                 self.send_header("Location", rule["destination"])
                 self.end_headers()
                 return
+        if path.startswith("/_vercel/insights/"):  # Vercel에서만 응답하는 방문 집계 스크립트
+            self.send_response(200); self.send_header("Content-Type", "text/javascript"); self.send_header("Content-Length", "0"); self.end_headers()
+            return
         target = PUBLIC / path.lstrip("/")
         if path.endswith("/"):
             target = target / "index.html"

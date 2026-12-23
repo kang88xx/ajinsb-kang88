@@ -1,5 +1,61 @@
+# 검색 엔진과 AI 검색의 수집을 모두 허용한다.
 User-agent: *
 Allow: /
 Disallow: /_p/
 
+User-agent: Yeti
+Allow: /
+Disallow: /_p/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /_p/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /_p/
+
+User-agent: Daumoa
+Allow: /
+Disallow: /_p/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /_p/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /_p/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /_p/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /_p/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /_p/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /_p/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /_p/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /_p/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /_p/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /_p/
 Sitemap: https://www.ajinbath.co.kr/sitemap.xml
