@@ -85,8 +85,11 @@ for path, want in [("/bbs/board.php?bo_table=inquiry&wr_id=1662", "견적문의�
                    ("/bbs/write.php?bo_table=inquiry", "견적문의는 전화"), ("/bbs/password.php?w=s&bo_table=inquiry&wr_id=5", "견적문의는 전화")]:
     status, _, body = fetch(BASE + path)
     note(status == 200 and want in body.decode("utf-8", "replace"), f"{path}: 연락처 안내가 아님 ({status})")
-for path in ["/adm/", "/bbs/register.php", "/data/dbconfig.php", "/bbs/board.php?bo_table=free"]:
-    note(fetch(BASE + path)[0] == 404, f"{path}: 404가 아님 ({fetch(BASE + path)[0]})")
+# 없는 관리자·PHP 주소가 막히는지는 로컬에서만 본다. Vercel에 이런 주소를 두드리면 방화벽이
+# 공격으로 보고 이 PC의 접속을 한동안 막는다(2026-12-23에 실제로 겪음).
+if "127.0.0.1" in BASE:
+    for path in ["/adm/", "/bbs/register.php", "/data/dbconfig.php", "/bbs/board.php?bo_table=free"]:
+        note(fetch(BASE + path)[0] == 404, f"{path}: 404가 아님 ({fetch(BASE + path)[0]})")
 status, _, body = fetch(BASE + "/html/location.php")
 note("고양시 일산동구 성현로 46-5" in body.decode("utf-8", "replace") and "map.kakao.com" in body.decode("utf-8", "replace"), "오시는 길: 새 주소·지도 버튼 없음")
 
