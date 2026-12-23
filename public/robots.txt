@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /_p/
+
+Sitemap: https://www.ajinbath.co.kr/sitemap.xml
