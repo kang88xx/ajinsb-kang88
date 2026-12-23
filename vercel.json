@@ -1,0 +1,507 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/bbs/login.php",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/html/image/favicon.ico",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "24"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-24.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "23"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-23.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "22"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-22.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "21"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-21.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "20"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-20.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "19"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-19.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "18"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-18.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "17"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-17.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "16"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-16.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "15"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-15.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "14"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-14.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "13"
+        }
+      ],
+      "destination": "/_p/bbs/gallery-13.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "notice"
+        },
+        {
+          "type": "query",
+          "key": "wr_id",
+          "value": "2"
+        }
+      ],
+      "destination": "/_p/bbs/notice-2.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_84iazImD_387f45b54e828e8ea43827f884d1521765499969\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-85f3b917dfb3.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_rjvJXcRi_6ab2897e7afb01e1356d1f74332ae7abcbf9dfb6\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-38f9e23ed466.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_hFD21Tgn_df5174bd53db75922a00fcd3bf64d60dcc8484bd\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-3b66dfc79a58.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_YRN3Zn8w_d0b2272cb4ee6af85644717bfb574ebddbc912c4\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-5e2b2876d4bd.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_FOefxtmC_7ebde22d499e2bb22787a42897c2e71da08cdaff\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-dddf4fe5ff01.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_3dLgWZ2c_9d8f07ee3a885617818af99c54eacde4d870ac68\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-abcb612cb8b9.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_bqHFw43h_f1f75610667adbe7ab9b0e9492172feb7e53e47f\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-3b20e02217a3.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_KjbPGBy5_e7c4a3fd846ca80d97691d0ac3186b6fe6156308\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-62b926774036.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_EkrYxUtT_ee5d116b0f0250902a30550bd21602250f780d41\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-a7ef24e4e6c2.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_M92Gpsqt_43db59a6fef7a013be22f5359b15c32f248eceb2\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-e9174afb73aa.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_mOnMGVw3_a17dac0fc554342a6fee16abf3d14fd2bfee05b8\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-11e48a540af5.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_jRaoXG29_bad4894fb0d6e9ac3fb209b7d0653dc97bdc5d0c\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-afc6e1b59dbd.html"
+    },
+    {
+      "source": "/bbs/view_image.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "fn",
+          "value": "e80096ca60aaa63942d0cab7eb0e427a_ORISmz7e_5538dd9b2e668aaddda0370ba61c2ef448cd6160\\.jpg"
+        }
+      ],
+      "destination": "/_p/bbs/view_image-270bf13cb70d.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "gallery"
+        }
+      ],
+      "destination": "/_p/bbs/gallery.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "notice"
+        }
+      ],
+      "destination": "/_p/bbs/notice.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "dataroom"
+        }
+      ],
+      "destination": "/_p/bbs/dataroom.html"
+    },
+    {
+      "source": "/bbs/board.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "bo_table",
+          "value": "inquiry"
+        }
+      ],
+      "destination": "/_p/bbs/inquiry.html"
+    },
+    {
+      "source": "/html/company.php",
+      "destination": "/_p/html/company.html"
+    },
+    {
+      "source": "/html/location.php",
+      "destination": "/_p/html/location.html"
+    },
+    {
+      "source": "/html/pro1.php",
+      "destination": "/_p/html/pro1.html"
+    },
+    {
+      "source": "/html/pro2.php",
+      "destination": "/_p/html/pro2.html"
+    },
+    {
+      "source": "/html/pro3.php",
+      "destination": "/_p/html/pro3.html"
+    },
+    {
+      "source": "/html/pro4.php",
+      "destination": "/_p/html/pro4.html"
+    },
+    {
+      "source": "/html/pro5.php",
+      "destination": "/_p/html/pro5.html"
+    },
+    {
+      "source": "/html/pro6.php",
+      "destination": "/_p/html/pro6.html"
+    },
+    {
+      "source": "/html/pro7.php",
+      "destination": "/_p/html/pro7.html"
+    },
+    {
+      "source": "/html/pro8.php",
+      "destination": "/_p/html/pro8.html"
+    },
+    {
+      "source": "/html/pro9.php",
+      "destination": "/_p/html/pro9.html"
+    },
+    {
+      "source": "/html/policy.php",
+      "destination": "/_p/html/policy.html"
+    },
+    {
+      "source": "/html/glass_popup.php",
+      "destination": "/_p/html/glass_popup.html"
+    },
+    {
+      "source": "/bbs/write.php",
+      "destination": "/_p/bbs/inquiry.html"
+    },
+    {
+      "source": "/bbs/password.php",
+      "destination": "/_p/bbs/inquiry.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/_external/fonts.googleapis.com/css",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/css; charset=utf-8"
+        }
+      ]
+    }
+  ]
+}
