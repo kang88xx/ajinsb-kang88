@@ -528,10 +528,10 @@ box-sizing:content-box;
 #main_visual .swiper-slide .backgroundimg .mobile_only{display:none;}
 #main_visual .swiper-slide .backgroundimg img{width:100%; height:auto;}
 #main_visual .sliderkit-text {width:100%; height:160px; position:absolute; top:50%; margin-top:-80px; left:50%;  margin-left:-50%; text-align:center; z-index:2;}
-#main_visual .sliderkit-text h1.lviewa{opacity:0; font-size:4em;  color:#fff; line-height:1.2em; font-weight:900; letter-spacing:-0.05em; text-shadow: 0px 0px 2px #000; padding-bottom:20px;}
-#main_visual .sliderkit-text h1.lviewa span {font-weight:300;}
-#main_visual .sliderkit-text h1.lviewa span.fc_red {color:#8cbed9; font-weight:900;  text-shadow:none;}
-#main_visual .sliderkit-text h1.ssviewa{opacity:0; font-size:1.85em;  color:#fff; line-height:1.4em;  font-weight:500; text-shadow: 0px 0px 2px #000; }
+#main_visual .sliderkit-text .lviewa{opacity:0; font-size:4em;  color:#fff; line-height:1.2em; font-weight:900; letter-spacing:-0.05em; text-shadow: 0px 0px 2px #000; padding-bottom:20px;}
+#main_visual .sliderkit-text .lviewa span {font-weight:300;}
+#main_visual .sliderkit-text .lviewa span.fc_red {color:#8cbed9; font-weight:900;  text-shadow:none;}
+#main_visual .sliderkit-text .ssviewa{opacity:0; font-size:1.85em;  color:#fff; line-height:1.4em;  font-weight:500; text-shadow: 0px 0px 2px #000; }
 #main_visual .swiper-button-prev,.swiper-container-rtl .swiper-button-next{left:60px; top:50%; margin-top:-25px; display:block; background:url("/html/image/visual_prev_on.png")  center left no-repeat; opacity : 0.7; width:50px; height:50px; color:rgba(255,255,255,0); transition: 0.5s all ease; -webkit-transition: 0.5s all ease; -moz-transition: 0.5s all ease; -ms-transition: 0.5s all ease; -o-transition: 0.5s all ease;}
 #main_visual .swiper-button-next,.swiper-container-rtl .swiper-button-prev{right:60px; top:50%; margin-top:-25px; display:block; background:url("/html/image/visual_next_on.png") center right no-repeat; opacity : 0.7; width:50px; height:50px; color:rgba(255,255,255,0); transition: 0.5s all ease; -webkit-transition: 0.5s all ease; -moz-transition: 0.5s all ease; -ms-transition: 0.5s all ease; -o-transition: 0.5s all ease;}
 #main_visual .swiper-button-prev:hover,.swiper-container-rtl .swiper-button-next:hover{opacity :1; }
@@ -844,8 +844,8 @@ table.tbla td.bg {font-size:0; padding:0; height:1px; border-bottom:1px solid #9
 	#main_visual .swiper-slide{width:100%; height:auto;}
 	#main_visual .swiper-slide div.backgroundimg{height:auto; }
 	#main_visual .sliderkit-text{height:120px; margin-top:-60px;}
-	#main_visual .sliderkit-text h1.lviewa{font-size:3em;}
-	#main_visual .sliderkit-text h1.ssviewa {font-size:1.5em;}
+	#main_visual .sliderkit-text .lviewa{font-size:3em;}
+	#main_visual .sliderkit-text .ssviewa {font-size:1.5em;}
 	#main_visual .swiper-container-horizontal > .swiper-pagination-bullets { bottom:40px;}
 
 
@@ -979,8 +979,8 @@ table.tbla td.bg {font-size:0; padding:0; height:1px; border-bottom:1px solid #9
 	#main_visual .swiper-slide .backgroundimg .mobile_only{display:block;}
 	#main_visual .swiper-slide .backgroundimg .pc_only{display:none;}
 	#main_visual .sliderkit-text{height:90px; margin-top:-45px;}
-	#main_visual .sliderkit-text h1.lviewa{font-size:1.85em;}
-	#main_visual .sliderkit-text h1.ssviewa {font-size:1.25em;}
+	#main_visual .sliderkit-text .lviewa{font-size:1.85em;}
+	#main_visual .sliderkit-text .ssviewa {font-size:1.25em;}
 	#main_visual .swiper-button-next, .swiper-button-prev{display:none !important;}
 
 	
@@ -1038,8 +1038,8 @@ table.tbla td.bg {font-size:0; padding:0; height:1px; border-bottom:1px solid #9
 
 
 	#main_visual .sliderkit-text{height:70px; margin-top:-85px;}
-	#main_visual .sliderkit-text h1.lviewa{font-size:1.55em; line-height:1.4em;}
-	#main_visual .sliderkit-text h1.ssviewa {font-size:1.3em; line-height:1.4em;}
+	#main_visual .sliderkit-text .lviewa{font-size:1.55em; line-height:1.4em;}
+	#main_visual .sliderkit-text .ssviewa {font-size:1.3em; line-height:1.4em;}
 
 
 
@@ -1079,8 +1079,8 @@ table.tbla td.bg {font-size:0; padding:0; height:1px; border-bottom:1px solid #9
 
 
 	#main_visual .sliderkit-text{height:70px; margin-top:-65px;}
-	#main_visual .sliderkit-text h1.lviewa span {font-size:1em; }
-	#main_visual .sliderkit-text h1.ssviewa {font-size:0.85em; line-height:1.4em;}
+	#main_visual .sliderkit-text .lviewa span {font-size:1em; }
+	#main_visual .sliderkit-text .ssviewa {font-size:0.85em; line-height:1.4em;}
 
 
 
